@@ -1,5 +1,5 @@
 # 🌟 마크업(HTML) 디테일
-시맨틱 태그: 의미에 맞는 태그 쓰기 (nav, header, main, section 등)
+시맨틱 태그: 의미에 맞는 태그 쓰기 (nav, header, main, section 등)  
 접근성 고려:
 이미지엔 alt 꼭 넣기
 링크 텍스트는 "문의하기", "서비스 소개" 처럼 구체적으로
